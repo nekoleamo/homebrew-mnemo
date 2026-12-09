@@ -10,29 +10,29 @@
 # 释里重复写 —— 写了也会被 sed 替换掉，读的人反而看不到占位符本来叫什么。
 class Mnemo < Formula
   desc "Local-first memory layer for coding agents (single SQLite file)"
-  homepage "https://github.com/nekoleamo/mnemo"
+  homepage "https://gitee.com/null_593_5354/mnemo"
   version "0.5.6"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nekoleamo/mnemo/releases/download/v#{version}/mnemo_v#{version}_darwin_arm64.tar.gz"
-      sha256 "3d9561440af543680e5f9fbb012b3d766cdac991b7fc40c84537bc1e32df5400"
+      url "https://gitee.com/null_593_5354/mnemo/releases/download/v#{version}/mnemo_v#{version}_darwin_arm64.tar.gz"
+      sha256 "e3805455bc60c3593ce6e18290ec3c8b05312fa6a53a92bd3c07cd8fbb4f4c0b"
     end
     on_intel do
-      url "https://github.com/nekoleamo/mnemo/releases/download/v#{version}/mnemo_v#{version}_darwin_amd64.tar.gz"
-      sha256 "5ab10995daaa842bd286a6a8c935e5d0784ac8d16df15401283f8c635b8b9294"
+      url "https://gitee.com/null_593_5354/mnemo/releases/download/v#{version}/mnemo_v#{version}_darwin_amd64.tar.gz"
+      sha256 "f010d22ca93a5c3a61c68de9fd516f6f07b0748652c8790ad56bd98c717164c7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nekoleamo/mnemo/releases/download/v#{version}/mnemo_v#{version}_linux_arm64.tar.gz"
-      sha256 "ed0826d596af7fa0d1fa24786813887fef4458de23a42a63991c257c745dbb41"
+      url "https://gitee.com/null_593_5354/mnemo/releases/download/v#{version}/mnemo_v#{version}_linux_arm64.tar.gz"
+      sha256 "5df0193374b63b7e2feaa42a095647b2e8a7eba0c6a61a165678db7ed3aac13b"
     end
     on_intel do
-      url "https://github.com/nekoleamo/mnemo/releases/download/v#{version}/mnemo_v#{version}_linux_amd64.tar.gz"
-      sha256 "970f9e0468c29602f625206a1fdcc30db79ad9b063a07341e8d3cdf0ab53462f"
+      url "https://gitee.com/null_593_5354/mnemo/releases/download/v#{version}/mnemo_v#{version}_linux_amd64.tar.gz"
+      sha256 "95cf93ed90519e5cd7d5464693cfdad8839625d6f7ffd5454247ef3b8c27f16d"
     end
   end
 
