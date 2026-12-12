@@ -11,28 +11,28 @@
 class Mnemo < Formula
   desc "Local-first memory layer for coding agents (single SQLite file)"
   homepage "https://github.com/nekoleamo/mnemo"
-  version "0.5.10"
+  version "0.5.11"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/nekoleamo/mnemo/releases/download/v#{version}/mnemo_v#{version}_darwin_arm64.tar.gz"
-      sha256 "e3814627ea014d54164ae3371819f1a97b6e3361e26fc0aef52df2757c3610ae"
+      sha256 "54fefe0f818d21f016f4564eaff5c44bdbf961f4cb1b0975ea0d4d182ed567f2"
     end
     on_intel do
       url "https://github.com/nekoleamo/mnemo/releases/download/v#{version}/mnemo_v#{version}_darwin_amd64.tar.gz"
-      sha256 "8c330f99973db63d71d693581957b47ae1b375c2f8bf8e5095a3bd4a7d019263"
+      sha256 "973c1b0fa8b83714125f1b63b7ba8fe41883e6b3830e254792ecea0ec677ba03"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/nekoleamo/mnemo/releases/download/v#{version}/mnemo_v#{version}_linux_arm64.tar.gz"
-      sha256 "c168db2b23d416c18732e4c0feff1ae724809a6041e2016a1ef4e60f883e543a"
+      sha256 "9e029c26fbd1a49896f966de61322b40370d0a835a6d14c1bcbf014543be6b53"
     end
     on_intel do
       url "https://github.com/nekoleamo/mnemo/releases/download/v#{version}/mnemo_v#{version}_linux_amd64.tar.gz"
-      sha256 "7dc3c5ac93a2154d83ebe7473560fc513263ad52fa56f451a8ac882e4d32ea26"
+      sha256 "38bf6ea01e287700cfe8cba6f9c6245aabfae47de4d0adabc10ddb7dc858ee6c"
     end
   end
 
